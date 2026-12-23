@@ -1,0 +1,8 @@
+.pio/
+build/
+OBJ/
+Objects/
+Listings/
+*.map
+*.lst
+*.uvguix.*
